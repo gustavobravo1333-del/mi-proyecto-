@@ -1,55 +1,40 @@
-/* Estilos modernos */
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a; /* Azul muy oscuro */
+    color: #f8fafc;
+    font-family: 'Segoe UI', sans-serif;
     margin: 0;
-    background-color: #e8f5e9; /* Verde clarito */
-    color: #2e7d32;
+    text-align: center;
 }
 
 header {
-    background-color: #1b5e20; /* Verde oscuro */
-    color: white;
-    text-align: center;
-    padding: 40px 20px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    background: linear-gradient(90deg, #1e40af, #3b82f6);
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
 }
 
-main {
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+.menu {
+    background-color: #1e293b;
+    padding: 10px;
+    font-size: 0.9em;
+    border-bottom: 2px solid #3b82f6;
 }
 
 .card {
-    background: white;
-    border-radius: 15px;
+    background-color: #1e293b;
+    margin: 20px auto;
     padding: 20px;
-    margin: 15px 0;
-    width: 90%;
-    max-width: 600px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-    border-left: 5px solid #29b6f6; /* Detalle azul tecnología */
+    width: 85%;
+    border-radius: 15px;
+    border-left: 5px solid #3b82f6;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
 }
 
 h2 {
-    color: #1565c0; /* Azul para resaltar */
-}
-
-ul {
-    list-style: none;
-    padding: 0;
-}
-
-li {
-    margin: 10px 0;
-    padding-left: 20px;
-    border-left: 2px solid #a5d6a7;
+    color: #3b82f6;
 }
 
 footer {
-    text-align: center;
     padding: 20px;
-    font-weight: bold;
-    color: #1b5e20;
+    font-size: 0.8em;
+    color: #94a3b8;
 }
